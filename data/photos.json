@@ -1,0 +1,169 @@
+{
+ "sizes": [
+  400,
+  1000,
+  2000
+ ],
+ "stories": {
+  "sidewalk": {
+   "photos": [
+    {
+     "id": "sidewalk-DSC_3538",
+     "name": "DSC_3538",
+     "slug": "sidewalk-3538",
+     "w": 1335,
+     "h": 2000,
+     "color": "#7A7B70",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3681",
+     "name": "DSC_3681",
+     "slug": "sidewalk-3681",
+     "w": 1335,
+     "h": 2000,
+     "color": "#808492",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3688",
+     "name": "DSC_3688",
+     "slug": "sidewalk-3688",
+     "w": 1335,
+     "h": 2000,
+     "color": "#B9B9B9",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3714",
+     "name": "DSC_3714",
+     "slug": "sidewalk-3714",
+     "w": 1335,
+     "h": 2000,
+     "color": "#A0A5A9",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3738",
+     "name": "DSC_3738",
+     "slug": "sidewalk-3738",
+     "w": 1335,
+     "h": 2000,
+     "color": "#9B9EA3",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3739",
+     "name": "DSC_3739",
+     "slug": "sidewalk-3739",
+     "w": 1335,
+     "h": 2000,
+     "color": "#888688",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3747",
+     "name": "DSC_3747",
+     "slug": "sidewalk-3747",
+     "w": 1335,
+     "h": 2000,
+     "color": "#A8A8A3",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3754",
+     "name": "DSC_3754",
+     "slug": "sidewalk-3754",
+     "w": 1335,
+     "h": 2000,
+     "color": "#888685",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3769",
+     "name": "DSC_3769",
+     "slug": "sidewalk-3769",
+     "w": 1335,
+     "h": 2000,
+     "color": "#9D9285",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3772",
+     "name": "DSC_3772",
+     "slug": "sidewalk-3772",
+     "w": 1335,
+     "h": 2000,
+     "color": "#B3BFC0",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3791",
+     "name": "DSC_3791",
+     "slug": "sidewalk-3791",
+     "w": 1335,
+     "h": 2000,
+     "color": "#8B8382",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3793",
+     "name": "DSC_3793",
+     "slug": "sidewalk-3793",
+     "w": 1335,
+     "h": 2000,
+     "color": "#7F7571",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3830",
+     "name": "DSC_3830",
+     "slug": "sidewalk-3830",
+     "w": 1335,
+     "h": 2000,
+     "color": "#9E9795",
+     "og": [
+      801,
+      1200
+     ]
+    }
+   ]
+  }
+ }
+}

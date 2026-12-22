@@ -1,0 +1,3 @@
+# Development only (hugo server): use the theme folders next to this site instead of the published modules.
+[module]
+  replacements = "github.com/FabioSol/hugo-photography-gallery-1 -> ../../hugo-photography-gallery-1, github.com/FabioSol/hugo-photography -> ../../hugo-photography"

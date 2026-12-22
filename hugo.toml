@@ -1,0 +1,15 @@
+baseURL = "https://photography.fabiosol.com/gallery-2026/"
+title = "Gallery 2026"
+languageCode = "en"
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  cover = "sidewalk-DSC_3681"   # link preview for the front page
+
+[module]
+  [[module.imports]]
+    path = "github.com/FabioSol/hugo-photography-gallery-1"
+
+# Take the theme's outputs (collection.json for the index)
+[outputs]
+  _merge = "deep"
