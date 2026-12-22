@@ -1,6 +1,10 @@
 github.com/FabioSol/hugo-photography v0.0.0-20261219012622-76b442cbddab h1:PvBynSrOoMWvhGFTmY7+cxW31hLZTRV6jdJDiUrmap8=
 github.com/FabioSol/hugo-photography v0.0.0-20261219012622-76b442cbddab/go.mod h1:P8nuMRPubU4+w0/DJIBF70CCDaACHLHTitRf1sEzlqI=
+github.com/FabioSol/hugo-photography v0.0.0-20261222154408-72b478a412f3 h1:2sbgoGF40sc2e4SLzCE1occsvQLx0Q9fcPnu/zV/uh4=
+github.com/FabioSol/hugo-photography v0.0.0-20261222154408-72b478a412f3/go.mod h1:P8nuMRPubU4+w0/DJIBF70CCDaACHLHTitRf1sEzlqI=
 github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261219012624-002b2b49350f h1:gpqa8wPSN8GLvxbrvzVPA55TuvpRLEmOR50FJeHjX1E=
 github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261219012624-002b2b49350f/go.mod h1:SqOyx/f9pDE2P+yQgIxu0Ru5Q5O2QWRcXzp1z0Bz5w4=
 github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261222094830-253391643dd0 h1:1nEUgavVdLb2qlHauhB/64UZPWIao3Dbu+3B8teoSL8=
 github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261222094830-253391643dd0/go.mod h1:SqOyx/f9pDE2P+yQgIxu0Ru5Q5O2QWRcXzp1z0Bz5w4=
+github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261222154410-d0dac6326ae9 h1:QelwR/eLIXnbPNQqZpN7yKjn/19Egbk8FuUJKNvyCn8=
+github.com/FabioSol/hugo-photography-gallery-1 v0.0.0-20261222154410-d0dac6326ae9/go.mod h1:SqOyx/f9pDE2P+yQgIxu0Ru5Q5O2QWRcXzp1z0Bz5w4=
