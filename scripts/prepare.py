@@ -19,6 +19,8 @@ SIZES = (400, 1000, 2000)
 OG = 1200
 STORIES = {  # export folder -> story id (= the content section, content/<id>/_index.md)
     "Sidewalk": "sidewalk",
+    "Buildings": "buildings",
+    "In-passing": "in-passing",
 }
 
 

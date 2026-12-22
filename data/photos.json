@@ -164,6 +164,326 @@
      ]
     }
    ]
+  },
+  "buildings": {
+   "photos": [
+    {
+     "id": "buildings-DSC_0761",
+     "name": "DSC_0761",
+     "slug": "buildings-0761",
+     "w": 2000,
+     "h": 1335,
+     "color": "#2C343E",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_0762",
+     "name": "DSC_0762",
+     "slug": "buildings-0762",
+     "w": 2000,
+     "h": 1335,
+     "color": "#2F3A4D",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_0813",
+     "name": "DSC_0813",
+     "slug": "buildings-0813",
+     "w": 2000,
+     "h": 1335,
+     "color": "#222423",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_0992",
+     "name": "DSC_0992",
+     "slug": "buildings-0992",
+     "w": 2000,
+     "h": 1335,
+     "color": "#66768A",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_1060",
+     "name": "DSC_1060",
+     "slug": "buildings-1060",
+     "w": 1335,
+     "h": 2000,
+     "color": "#5C5E63",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "buildings-DSC_1261",
+     "name": "DSC_1261",
+     "slug": "buildings-1261",
+     "w": 1335,
+     "h": 2000,
+     "color": "#5F6567",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "buildings-DSC_1835",
+     "name": "DSC_1835",
+     "slug": "buildings-1835",
+     "w": 2000,
+     "h": 1335,
+     "color": "#787E84",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_3706",
+     "name": "DSC_3706",
+     "slug": "buildings-3706",
+     "w": 2000,
+     "h": 1335,
+     "color": "#98AAB8",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_3746",
+     "name": "DSC_3746",
+     "slug": "buildings-3746",
+     "w": 1335,
+     "h": 2000,
+     "color": "#A6ADB1",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "buildings-DSC_3750",
+     "name": "DSC_3750",
+     "slug": "buildings-3750",
+     "w": 2000,
+     "h": 1335,
+     "color": "#8CA2A8",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_3753",
+     "name": "DSC_3753",
+     "slug": "buildings-3753",
+     "w": 2000,
+     "h": 1335,
+     "color": "#ACBCC5",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "buildings-DSC_3771",
+     "name": "DSC_3771",
+     "slug": "buildings-3771",
+     "w": 1335,
+     "h": 2000,
+     "color": "#A5B1AF",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "buildings-DSC_3774",
+     "name": "DSC_3774",
+     "slug": "buildings-3774",
+     "w": 2000,
+     "h": 1335,
+     "color": "#9AAECB",
+     "og": [
+      1200,
+      801
+     ]
+    }
+   ]
+  },
+  "in-passing": {
+   "photos": [
+    {
+     "id": "in-passing-DSC_0071",
+     "name": "DSC_0071",
+     "slug": "in-passing-0071",
+     "w": 2000,
+     "h": 1335,
+     "color": "#A1A4A8",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_0079",
+     "name": "DSC_0079",
+     "slug": "in-passing-0079",
+     "w": 2000,
+     "h": 1335,
+     "color": "#6A6869",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_0991",
+     "name": "DSC_0991",
+     "slug": "in-passing-0991",
+     "w": 2000,
+     "h": 1335,
+     "color": "#4F5962",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_1856",
+     "name": "DSC_1856",
+     "slug": "in-passing-1856",
+     "w": 2000,
+     "h": 1335,
+     "color": "#6E6E68",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_1938",
+     "name": "DSC_1938",
+     "slug": "in-passing-1938",
+     "w": 2000,
+     "h": 1335,
+     "color": "#8A8A80",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_2036",
+     "name": "DSC_2036",
+     "slug": "in-passing-2036",
+     "w": 2000,
+     "h": 1335,
+     "color": "#22221B",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_2137",
+     "name": "DSC_2137",
+     "slug": "in-passing-2137",
+     "w": 2000,
+     "h": 1335,
+     "color": "#9D9D9C",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_2154",
+     "name": "DSC_2154",
+     "slug": "in-passing-2154",
+     "w": 2000,
+     "h": 1335,
+     "color": "#3E3E39",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_2226",
+     "name": "DSC_2226",
+     "slug": "in-passing-2226",
+     "w": 2000,
+     "h": 1335,
+     "color": "#9F9E98",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_3778",
+     "name": "DSC_3778",
+     "slug": "in-passing-3778",
+     "w": 2000,
+     "h": 1335,
+     "color": "#7A7F7E",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_3781",
+     "name": "DSC_3781",
+     "slug": "in-passing-3781",
+     "w": 2000,
+     "h": 1335,
+     "color": "#8C98A9",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_3783",
+     "name": "DSC_3783",
+     "slug": "in-passing-3783",
+     "w": 2000,
+     "h": 1335,
+     "color": "#858281",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_3841",
+     "name": "DSC_3841",
+     "slug": "in-passing-3841",
+     "w": 1335,
+     "h": 2000,
+     "color": "#97978E",
+     "og": [
+      801,
+      1200
+     ]
+    }
+   ]
   }
  }
 }
