@@ -8,18 +8,6 @@
   "sidewalk": {
    "photos": [
     {
-     "id": "sidewalk-DSC_3538",
-     "name": "DSC_3538",
-     "slug": "sidewalk-3538",
-     "w": 1335,
-     "h": 2000,
-     "color": "#7A7B70",
-     "og": [
-      801,
-      1200
-     ]
-    },
-    {
      "id": "sidewalk-DSC_3681",
      "name": "DSC_3681",
      "slug": "sidewalk-3681",
@@ -38,6 +26,18 @@
      "w": 1335,
      "h": 2000,
      "color": "#B9B9B9",
+     "og": [
+      801,
+      1200
+     ]
+    },
+    {
+     "id": "sidewalk-DSC_3703",
+     "name": "DSC_3703",
+     "slug": "sidewalk-3703",
+     "w": 1335,
+     "h": 2000,
+     "color": "#969695",
      "og": [
       801,
       1200
@@ -204,12 +204,12 @@
      ]
     },
     {
-     "id": "buildings-DSC_0992",
-     "name": "DSC_0992",
-     "slug": "buildings-0992",
+     "id": "buildings-DSC_1018",
+     "name": "DSC_1018",
+     "slug": "buildings-1018",
      "w": 2000,
      "h": 1335,
-     "color": "#66768A",
+     "color": "#545F6F",
      "og": [
       1200,
       801
@@ -237,6 +237,18 @@
      "og": [
       801,
       1200
+     ]
+    },
+    {
+     "id": "buildings-DSC_1274",
+     "name": "DSC_1274",
+     "slug": "buildings-1274",
+     "w": 2000,
+     "h": 1335,
+     "color": "#4F524E",
+     "og": [
+      1200,
+      801
      ]
     },
     {
@@ -288,18 +300,6 @@
      ]
     },
     {
-     "id": "buildings-DSC_3753",
-     "name": "DSC_3753",
-     "slug": "buildings-3753",
-     "w": 2000,
-     "h": 1335,
-     "color": "#ACBCC5",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
      "id": "buildings-DSC_3771",
      "name": "DSC_3771",
      "slug": "buildings-3771",
@@ -328,30 +328,6 @@
   "in-passing": {
    "photos": [
     {
-     "id": "in-passing-DSC_0071",
-     "name": "DSC_0071",
-     "slug": "in-passing-0071",
-     "w": 2000,
-     "h": 1335,
-     "color": "#A1A4A8",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
-     "id": "in-passing-DSC_0079",
-     "name": "DSC_0079",
-     "slug": "in-passing-0079",
-     "w": 2000,
-     "h": 1335,
-     "color": "#6A6869",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
      "id": "in-passing-DSC_0991",
      "name": "DSC_0991",
      "slug": "in-passing-0991",
@@ -364,36 +340,12 @@
      ]
     },
     {
-     "id": "in-passing-DSC_1856",
-     "name": "DSC_1856",
-     "slug": "in-passing-1856",
+     "id": "in-passing-DSC_0981",
+     "name": "DSC_0981",
+     "slug": "in-passing-0981",
      "w": 2000,
      "h": 1335,
-     "color": "#6E6E68",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
-     "id": "in-passing-DSC_1938",
-     "name": "DSC_1938",
-     "slug": "in-passing-1938",
-     "w": 2000,
-     "h": 1335,
-     "color": "#8A8A80",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
-     "id": "in-passing-DSC_2036",
-     "name": "DSC_2036",
-     "slug": "in-passing-2036",
-     "w": 2000,
-     "h": 1335,
-     "color": "#22221B",
+     "color": "#3F3F3F",
      "og": [
       1200,
       801
@@ -418,18 +370,6 @@
      "w": 2000,
      "h": 1335,
      "color": "#3E3E39",
-     "og": [
-      1200,
-      801
-     ]
-    },
-    {
-     "id": "in-passing-DSC_2226",
-     "name": "DSC_2226",
-     "slug": "in-passing-2226",
-     "w": 2000,
-     "h": 1335,
-     "color": "#9F9E98",
      "og": [
       1200,
       801
@@ -481,6 +421,66 @@
      "og": [
       801,
       1200
+     ]
+    },
+    {
+     "id": "in-passing-DSC_2226",
+     "name": "DSC_2226",
+     "slug": "in-passing-2226",
+     "w": 2000,
+     "h": 1335,
+     "color": "#9F9E98",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_0079",
+     "name": "DSC_0079",
+     "slug": "in-passing-0079",
+     "w": 2000,
+     "h": 1335,
+     "color": "#6A6869",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_0071",
+     "name": "DSC_0071",
+     "slug": "in-passing-0071",
+     "w": 2000,
+     "h": 1335,
+     "color": "#A1A4A8",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_0998",
+     "name": "DSC_0998",
+     "slug": "in-passing-0998",
+     "w": 2000,
+     "h": 1335,
+     "color": "#030303",
+     "og": [
+      1200,
+      801
+     ]
+    },
+    {
+     "id": "in-passing-DSC_1443",
+     "name": "DSC_1443",
+     "slug": "in-passing-1443",
+     "w": 2000,
+     "h": 1335,
+     "color": "#332026",
+     "og": [
+      1200,
+      801
      ]
     }
    ]

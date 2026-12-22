@@ -8,6 +8,7 @@ Usage: python3 scripts/prepare.py [exports dir]      (default: ~/Pictures/Export
 Existing images are kept; delete one to regenerate it. Needs ImageMagick (magick).
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -22,6 +23,13 @@ STORIES = {  # export folder -> story id (= the content section, content/<id>/_i
     "Buildings": "buildings",
     "In-passing": "in-passing",
 }
+
+
+def story_order(sid):
+    """optional `order: [DSC_0991, DSC_0981, …]` in content/<story>/_index.md; photos not listed follow in file order"""
+    fm = (SITE / "content" / sid / "_index.md").read_text()
+    m = re.search(r"^order:\s*\[([^\]]*)\]", fm, re.M)
+    return [x.strip().strip("'\"") for x in m.group(1).split(",") if x.strip()] if m else []
 
 
 def magick(*args: str) -> str:
@@ -49,6 +57,11 @@ for folder, sid in STORIES.items():
         ow, oh = (OG, round(h * OG / w)) if w >= h else (round(w * OG / h), OG)
         photos.append({"id": pid, "name": name, "slug": slug, "w": w, "h": h, "color": color, "og": [ow, oh]})
         print(f"{slug:14} {w}x{h}  {color}")
+    order = story_order(sid)
+    unknown = [n for n in order if n not in {p["name"] for p in photos}]
+    if unknown:
+        sys.exit(f"{sid}: order lists photos that aren't exported: {unknown}")
+    photos.sort(key=lambda p: (order.index(p["name"]) if p["name"] in order else len(order), p["name"]))
     stories[sid] = {"photos": photos}
 
 (SITE / "data" / "photos.json").write_text(json.dumps({"sizes": SIZES, "stories": stories}, indent=1) + "\n")
